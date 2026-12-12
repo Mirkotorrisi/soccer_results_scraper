@@ -1,5 +1,5 @@
 # Usa un'immagine di base Python
-FROM python:3.10-slim
+FROM python:3.13-slim
 
 # Installa Poetry
 RUN pip install poetry

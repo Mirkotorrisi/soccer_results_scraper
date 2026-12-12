@@ -18,7 +18,7 @@ jobs:
         run: |
           pip install poetry
           poetry install
-      - name: Lint (solo errori reali: sintassi, nomi non definiti)
+      - name: "Lint (solo errori reali: sintassi, nomi non definiti)"
         run: poetry run flake8 --select=E9,F63,F7,F82 run.py scraper
       - name: Smoke test (import e creazione app Flask)
         run: poetry run python -c "from scraper import create_app; create_app()"
